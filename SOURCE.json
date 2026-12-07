@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/theticketfairy/agent-skills",
-  "source_commit": "186567788b4881e5c37fadc69132756dd3c02bda",
+  "source_commit": "657cd29f9bc8031fba0aae39004a6271872921b8",
   "uncommitted_source": false,
   "skills": [
     {
@@ -11,47 +11,47 @@
     {
       "name": "set-up-event-tickets",
       "source_path": "skills/set-up-event-tickets/SKILL.md",
-      "sha256": "8d32a229dffb038146570996cd1c16d5a134c7d03b4b123a25ae310361041f89"
+      "sha256": "24a287d43ab3051df2c155e69f1a2aea4cd239546bf013bffdce11227c427932"
     },
     {
       "name": "follow-event-type-playbooks",
       "source_path": "skills/follow-event-type-playbooks/SKILL.md",
-      "sha256": "bee917734d50cf2f686c4f17151982fad8f239e3bfccb79e62744eebe64efe78"
+      "sha256": "dbf9f35c4fcb297ec90cd0a7e994b860cba4350a8ed481682988d7d8c2c1bfe9"
     },
     {
       "name": "run-event-workflows",
       "source_path": "skills/run-event-workflows/SKILL.md",
-      "sha256": "735e5973106c6f9a9a54aef917918d2329113ea08a12557963a256c2c4a613ba"
+      "sha256": "c44773ad97ba618e839d64e9c996def20585b14d9e1330838fbbe60d29e37374"
     },
     {
       "name": "sell-passes-and-extras",
       "source_path": "skills/sell-passes-and-extras/SKILL.md",
-      "sha256": "3309438ffc85a20134b814e2baac86a1a29860df43834c0033daa842e563e124"
+      "sha256": "be2d0fd4a03f83c7b77feeae783293b91b80ecde80c93adc7bbbef526ce783af"
     },
     {
       "name": "manage-venue-pages",
       "source_path": "skills/manage-venue-pages/SKILL.md",
-      "sha256": "61e41d4f86af482de68107fd008396dab1df3458c80bd0509d407d36d5257cbb"
+      "sha256": "e9c94901c280045a0c36eeef51825f1ae6a9a2604b0c478d311790d2c05b818d"
     },
     {
       "name": "manage-brand-and-team",
       "source_path": "skills/manage-brand-and-team/SKILL.md",
-      "sha256": "658b4587acf9b9e491e005328b17dae25199814f1f85d4c4b3ceba7eee683865"
+      "sha256": "f6ea9d03d339342ca8590c5eb8a9e756d781896c5a4a9a066d47550bc60cad90"
     },
     {
       "name": "book-and-advance-artists",
       "source_path": "skills/book-and-advance-artists/SKILL.md",
-      "sha256": "52b43d6d61e50982933a9c959f1ff4fa6166a51d3c6f8d39a6c402cfa8c277e5"
+      "sha256": "5116819a5b736777e9c1178317e6e309facc9a114d514f0bfd1a6051c7b0824e"
     },
     {
       "name": "book-hotels-and-travel-for-the-team",
       "source_path": "skills/book-hotels-and-travel-for-the-team/SKILL.md",
-      "sha256": "00afb94e4177891e90414b51a587cf8eaa09c64d5d75d2659bb5b2063bb03c81"
+      "sha256": "349aab371e31b3188c226bb50516bcf4e01500e509663a508aad6704964d8c36"
     },
     {
       "name": "plan-the-running-order-and-show-day",
       "source_path": "skills/plan-the-running-order-and-show-day/SKILL.md",
-      "sha256": "db302e0e1c85a6c0637816040784805489ad1b490357e12ac3a9dafaeec44884"
+      "sha256": "26067e765ffd9bb9f4c964b875c0fa8880b8efbbe97138ccb19c3ce2fe2951c2"
     }
   ]
 }
