@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/theticketfairy/agent-skills",
-  "source_commit": "b55dbef07dafa3a90c6a639ed0f9040f4e251d9f",
+  "source_commit": "92b6ef1b5334b90280d2dfd24638451bddd9828b",
   "uncommitted_source": false,
   "skills": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "set-up-event-tickets",
       "source_path": "skills/set-up-event-tickets/SKILL.md",
-      "sha256": "d35b036bc63a370a28cf11d577b0a3ffc557c4551c537d895f8cf717f3db7d17"
+      "sha256": "19dc126c42d46bb149d8eca87ee2917decd549b3e68f783df6e6b6b576f4e0ab"
     },
     {
       "name": "follow-event-type-playbooks",
@@ -21,7 +21,7 @@
     {
       "name": "run-event-workflows",
       "source_path": "skills/run-event-workflows/SKILL.md",
-      "sha256": "69d62bd65d6b4beecbba6ec9d733e53061cbc9f62e45f3cc5095f9482db3c748"
+      "sha256": "2a4315b1e3647d275f55eda92c844bf980f1d764722a88ccefc6ca9f657560ae"
     },
     {
       "name": "sell-passes-and-extras",
